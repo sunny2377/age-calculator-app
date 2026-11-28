@@ -1,2 +1,2 @@
 # Age-Calculator-App
-It cancalculate how old are you
+It can calculate how old are you
